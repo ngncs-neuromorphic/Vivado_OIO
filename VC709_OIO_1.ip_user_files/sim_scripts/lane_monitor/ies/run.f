@@ -1,0 +1,14 @@
+-makelib ies_lib/xpm -sv \
+  "/home/jkincaid/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv" \
+  "/home/jkincaid/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv" \
+-endlib
+-makelib ies_lib/xpm \
+  "/home/jkincaid/Xilinx/Vivado/2021.1/data/ip/xpm/xpm_VCOMP.vhd" \
+-endlib
+-makelib ies_lib/xil_defaultlib \
+  "../../../../VC709_OIO_1.gen/sources_1/ip/lane_monitor/sim/lane_monitor.v" \
+-endlib
+-makelib ies_lib/xil_defaultlib \
+  glbl.v
+-endlib
+

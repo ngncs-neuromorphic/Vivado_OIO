@@ -1,0 +1,300 @@
+#-----------------------------------------------------------
+# Vivado v2021.1 (64-bit)
+# SW Build 3247384 on Thu Jun 10 19:36:07 MDT 2021
+# IP Build 3246043 on Fri Jun 11 00:30:35 MDT 2021
+# Start of session at: Sun Nov 16 21:31:42 2025
+# Process ID: 518328
+# Current directory: /home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.runs/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_synth_1
+# Command line: vivado -log rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.tcl
+# Log file: /home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.runs/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_synth_1/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.vds
+# Journal file: /home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.runs/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_synth_1/vivado.jou
+#-----------------------------------------------------------
+source rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/jkincaid/Xilinx/Vivado/2021.1/data/ip'.
+Command: synth_design -top rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly -part xc7vx690tffg1761-2 -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7vx690t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7vx690t'
+INFO: [Common 17-1540] The version limit for your license is '2021.10' and has expired for new software. A version limit expiration means that, although you may be able to continue to use the current version of tools or IP with this license, you will not be eligible for any updates or new releases.
+INFO: [Device 21-403] Loading part xc7vx690tffg1761-2
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 518522
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 2569.809 ; gain = 0.000 ; free physical = 3093 ; free virtual = 16254
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly' [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.v:73]
+INFO: [Synth 8-6157] synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_init' [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_init.v:71]
+INFO: [Synth 8-6157] synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_multi_gt' [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_multi_gt.v:71]
+INFO: [Synth 8-6157] synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_GT' [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_gt.v:71]
+INFO: [Synth 8-6157] synthesizing module 'GTHE2_CHANNEL' [/home/jkincaid/Xilinx/Vivado/2021.1/scripts/rt/data/unisim_comp.v:28824]
+INFO: [Synth 8-6155] done synthesizing module 'GTHE2_CHANNEL' (1#1) [/home/jkincaid/Xilinx/Vivado/2021.1/scripts/rt/data/unisim_comp.v:28824]
+INFO: [Synth 8-6155] done synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_GT' (2#1) [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_gt.v:71]
+INFO: [Synth 8-6157] synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_cpll_railing' [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_cpll_railing.v:68]
+INFO: [Synth 8-6157] synthesizing module 'BUFH' [/home/jkincaid/Xilinx/Vivado/2021.1/scripts/rt/data/unisim_comp.v:1319]
+INFO: [Synth 8-6155] done synthesizing module 'BUFH' (3#1) [/home/jkincaid/Xilinx/Vivado/2021.1/scripts/rt/data/unisim_comp.v:1319]
+INFO: [Synth 8-6155] done synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_cpll_railing' (4#1) [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_cpll_railing.v:68]
+INFO: [Synth 8-6155] done synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_multi_gt' (5#1) [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_multi_gt.v:71]
+INFO: [Synth 8-6157] synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_RX_STARTUP_FSM' [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/example_design/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_rx_startup_fsm.v:94]
+INFO: [Synth 8-6157] synthesizing module 'FDP' [/home/jkincaid/Xilinx/Vivado/2021.1/scripts/rt/data/unisim_comp.v:27764]
+INFO: [Synth 8-6155] done synthesizing module 'FDP' (6#1) [/home/jkincaid/Xilinx/Vivado/2021.1/scripts/rt/data/unisim_comp.v:27764]
+INFO: [Synth 8-6157] synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_sync_block' [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/example_design/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_sync_block.v:78]
+INFO: [Synth 8-6157] synthesizing module 'FD' [/home/jkincaid/Xilinx/Vivado/2021.1/scripts/rt/data/unisim_comp.v:27596]
+INFO: [Synth 8-6155] done synthesizing module 'FD' (7#1) [/home/jkincaid/Xilinx/Vivado/2021.1/scripts/rt/data/unisim_comp.v:27596]
+INFO: [Synth 8-6155] done synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_sync_block' (8#1) [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/example_design/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_sync_block.v:78]
+INFO: [Synth 8-6155] done synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_RX_STARTUP_FSM' (9#1) [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/example_design/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_rx_startup_fsm.v:94]
+INFO: [Synth 8-6155] done synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_init' (10#1) [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_init.v:71]
+INFO: [Synth 8-6155] done synthesizing module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly' (11#1) [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.v:73]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2569.809 ; gain = 0.000 ; free physical = 2257 ; free virtual = 15418
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2569.809 ; gain = 0.000 ; free physical = 2253 ; free virtual = 15415
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2569.809 ; gain = 0.000 ; free physical = 2253 ; free virtual = 15415
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2569.809 ; gain = 0.000 ; free physical = 2246 ; free virtual = 15408
+INFO: [Netlist 29-17] Analyzing 496 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_ooc.xdc] for cell 'inst'
+Parsing XDC File [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.xdc] for cell 'inst'
+Finished Parsing XDC File [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.gen/sources_1/ip/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.xdc] for cell 'inst'
+Parsing XDC File [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.runs/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.runs/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2674.652 ; gain = 0.000 ; free physical = 2945 ; free virtual = 16120
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 496 instances were transformed.
+  FD => FDRE: 480 instances
+  FDP => FDPE: 16 instances
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2677.621 ; gain = 2.969 ; free physical = 2944 ; free virtual = 16119
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 3001 ; free virtual = 16212
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7vx690tffg1761-2
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 3001 ; free virtual = 16212
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  /home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.runs/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 3001 ; free virtual = 16212
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'rx_state_reg' in module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_RX_STARTUP_FSM'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    INIT |                             0000 |                             0000
+       ASSERT_ALL_RESETS |                             0001 |                             0001
+       WAIT_FOR_PLL_LOCK |                             0010 |                             0010
+       RELEASE_PLL_RESET |                             0011 |                             0011
+    VERIFY_RECCLK_STABLE |                             0100 |                             0100
+      RELEASE_MMCM_RESET |                             0101 |                             0101
+       WAIT_FOR_RXUSRCLK |                             0110 |                             0110
+         WAIT_RESET_DONE |                             0111 |                             0111
+      DO_PHASE_ALIGNMENT |                             1000 |                             1000
+      MONITOR_DATA_VALID |                             1001 |                             1001
+                FSM_DONE |                             1010 |                             1010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'rx_state_reg' using encoding 'sequential' in module 'rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_RX_STARTUP_FSM'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 3023 ; free virtual = 16198
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 8     
+	   2 Input    8 Bit       Adders := 24    
+	   2 Input    2 Bit       Adders := 8     
++---Registers : 
+	              128 Bit    Registers := 1     
+	               96 Bit    Registers := 1     
+	               32 Bit    Registers := 8     
+	                8 Bit    Registers := 24    
+	                2 Bit    Registers := 8     
+	                1 Bit    Registers := 216   
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 8     
+	   2 Input    8 Bit        Muxes := 8     
+	  11 Input    4 Bit        Muxes := 8     
+	   2 Input    4 Bit        Muxes := 48    
+	   2 Input    2 Bit        Muxes := 8     
+	   2 Input    1 Bit        Muxes := 104   
+	  11 Input    1 Bit        Muxes := 176   
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 3600 (col length:200)
+BRAMs: 2940 (col length: RAMB18 200 RAMB36 100)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 3001 ; free virtual = 16179
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2882 ; free virtual = 16060
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2879 ; free virtual = 16057
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2872 ; free virtual = 16050
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2869 ; free virtual = 16047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2869 ; free virtual = 16047
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2863 ; free virtual = 16042
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2863 ; free virtual = 16041
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2861 ; free virtual = 16039
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2860 ; free virtual = 16039
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++---------------------------------------------------------+-----------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name                                              | RTL Name                                                                                      | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++---------------------------------------------------------+-----------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_init | rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_i/cpll_railing0_i/cpllreset_wait_reg[127] | 128    | 1     | NO           | NO                 | YES               | 0      | 4       | 
+|rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_init | rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_i/cpll_railing0_i/cpllpd_wait_reg[95]     | 96     | 1     | NO           | NO                 | YES               | 0      | 3       | 
++---------------------------------------------------------+-----------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------------+------+
+|      |Cell          |Count |
++------+--------------+------+
+|1     |BUFH          |     1|
+|2     |CARRY4        |   168|
+|3     |GTHE2_CHANNEL |     8|
+|4     |LUT1          |   176|
+|5     |LUT2          |   112|
+|6     |LUT3          |    64|
+|7     |LUT4          |   136|
+|8     |LUT5          |   432|
+|9     |LUT6          |   288|
+|10    |SRLC32E       |     7|
+|11    |FD            |   336|
+|12    |FDCE          |    72|
+|13    |FDRE          |   826|
+|14    |FDSE          |    48|
++------+--------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2860 ; free virtual = 16039
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2677.621 ; gain = 0.000 ; free physical = 2911 ; free virtual = 16089
+Synthesis Optimization Complete : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2677.621 ; gain = 107.812 ; free physical = 2911 ; free virtual = 16089
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2677.621 ; gain = 0.000 ; free physical = 3005 ; free virtual = 16184
+INFO: [Netlist 29-17] Analyzing 504 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2683.559 ; gain = 0.000 ; free physical = 2926 ; free virtual = 16105
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 336 instances were transformed.
+  FD => FDRE: 336 instances
+
+Synth Design complete, checksum: f6c4d53e
+INFO: [Common 17-83] Releasing license: Synthesis
+44 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 2683.559 ; gain = 121.754 ; free physical = 3077 ; free virtual = 16255
+INFO: [Common 17-600] The following parameters have non-default value.
+tcl.collectionResultDisplayLimit
+INFO: [Common 17-1381] The checkpoint '/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.runs/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_synth_1/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly, cache-ID = d385444300103367
+INFO: [Common 17-1381] The checkpoint '/home/jkincaid/Xilinx/Vivado/2021.1/VC709_Optical_Base/VC709_OIO_1/VC709_OIO_1.runs/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_synth_1/rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_utilization_synth.rpt -pb rx_gtwizard_vc709_fmcpartial_optical_quadpll_txonly_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sun Nov 16 21:32:07 2025...

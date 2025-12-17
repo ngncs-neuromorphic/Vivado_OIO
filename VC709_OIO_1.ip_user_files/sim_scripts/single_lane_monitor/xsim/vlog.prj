@@ -1,0 +1,6 @@
+verilog xil_defaultlib --include "../../../../VC709_OIO_1.gen/sources_1/ip/single_lane_monitor/hdl/verilog" \
+"../../../../VC709_OIO_1.gen/sources_1/ip/single_lane_monitor/sim/single_lane_monitor.v" \
+
+verilog xil_defaultlib "glbl.v"
+
+nosort

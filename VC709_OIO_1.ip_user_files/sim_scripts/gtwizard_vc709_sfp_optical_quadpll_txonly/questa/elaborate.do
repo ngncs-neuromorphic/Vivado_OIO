@@ -1,0 +1,1 @@
+vopt -64 +acc=npr -l elaborate.log -L xil_defaultlib -L xpm -L unisims_ver -L unimacro_ver -L secureip -work xil_defaultlib xil_defaultlib.gtwizard_vc709_sfp_optical_quadpll_txonly xil_defaultlib.glbl -o gtwizard_vc709_sfp_optical_quadpll_txonly_opt

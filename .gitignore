@@ -1,0 +1,93 @@
+# -------------------------------------------------------------------------
+# Vivado 2021+ Project Mode Gitignore
+# -------------------------------------------------------------------------
+
+# 1. IGNORE VIVADO GENERATED BUILD & TEMP DIRS
+# These contain massive build artifacts that can be regenerated.
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+
+# 2. IGNORE VIVADO LOGS & JOURNALS
+# These change every time you click a button.
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.vdi
+hs_err_*.log
+
+# 3. TRACK PROJECT DEFINITION
+# You need the project file to open it in the GUI.
+!*.xpr
+
+# 4. TRACK SOURCES
+# Ensure all HDL, constraints, and memory files are tracked
+!*.v
+!*.sv
+!*.vhd
+!*.vhdl
+!*.xdc
+!*.mem
+!*.coe
+!*.elf
+!*.tcl
+
+# 5. TRACK BLOCK DESIGNS (.bd)
+# The .bd file is the XML source of your block design.
+# The .ui file holds the visual layout (where blocks sit on screen).
+!*.bd
+!*.ui
+
+# 6. TRACK IP CONFIGURATIONS (.xci)
+# The .xci file allows Vivado to regenerate the IP output products.
+# We must un-ignore these because they often live inside ignored directories.
+!*.xci
+!*.xcix
+
+# 7. HANDLE EXTERNAL IP (IMPORTED) & BD WRAPPERS
+# Often located in .srcs. We want to ignore the 'generated' IP junk
+# but KEEP the user-added IP sources.
+
+# Ignore all subdirectories in srcs generally...
+# (But we will whitelist the important stuff below)
+# Note: If your directory structure is standard, the lines below work.
+
+# Force git to check inside the source directories
+!*/
+!*.srcs/
+!*.srcs/*/
+!*.srcs/*/*/
+
+# Ignore standard generated output folders inside sources
+# (These usually contain simulation models that Vivado auto-creates)
+*.srcs/**/ip/*/*_sim_netlist.vhdl
+*.srcs/**/ip/*/*_sim_netlist.v
+*.srcs/**/ip/*/*_stub.vhdl
+*.srcs/**/ip/*/*_stub.v
+*.srcs/**/ip/*/*.dcp
+*.srcs/**/ip/*/*.xml
+*.srcs/**/ip/*/*.txt
+
+# BUT... if you have "External IP" copied directly into the project structure,
+# those source files might technically look like generated files to git.
+# To be safe for your specific request:
+# We explicitly track common source extensions again to override the ignores above.
+!*.srcs/**/*.v
+!*.srcs/**/*.sv
+!*.srcs/**/*.vhd
+!*.srcs/**/*.xci
+!*.srcs/**/*.bd
+!*.srcs/**/*.ui
+!*.srcs/**/*.xdc
+
+# 8. OUTPUTS
+# Ignore bitstreams and reports (unless you specifically want to track releases)
+*.bit
+*.bin
+*.ltx
+*.rpt

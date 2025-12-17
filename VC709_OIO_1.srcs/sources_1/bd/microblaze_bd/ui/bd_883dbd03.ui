@@ -1,0 +1,119 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.714556",
+   "Default View_TopLeft":"-249,-120",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port rs232_uart -pg 1 -lvl 6 -x 2300 -y 260 -defaultsOSRD
+preplace port iic_main -pg 1 -lvl 6 -x 2300 -y 110 -defaultsOSRD
+preplace port port-id_mb_clk -pg 1 -lvl 0 -x -120 -y 160 -defaultsOSRD
+preplace port port-id_mb_reset -pg 1 -lvl 0 -x -120 -y 240 -defaultsOSRD
+preplace port port-id_reg_file_clk -pg 1 -lvl 0 -x -120 -y 320 -defaultsOSRD
+preplace port port-id_reg_file_reset -pg 1 -lvl 0 -x -120 -y 530 -defaultsOSRD
+preplace portBus axi_iic_reset -pg 1 -lvl 6 -x 2300 -y 150 -defaultsOSRD
+preplace portBus reg1_o_0 -pg 1 -lvl 6 -x 2300 -y 520 -defaultsOSRD
+preplace portBus reg4_o_0 -pg 1 -lvl 6 -x 2300 -y 580 -defaultsOSRD
+preplace portBus reg5_o_0 -pg 1 -lvl 6 -x 2300 -y 600 -defaultsOSRD
+preplace portBus reg2_o_0 -pg 1 -lvl 6 -x 2300 -y 540 -defaultsOSRD
+preplace portBus reg3_o_0 -pg 1 -lvl 6 -x 2300 -y 560 -defaultsOSRD
+preplace portBus reg6_o_0 -pg 1 -lvl 6 -x 2300 -y 620 -defaultsOSRD
+preplace portBus reg7_o_0 -pg 1 -lvl 6 -x 2300 -y 640 -defaultsOSRD
+preplace portBus cpu_wr_pulse_o_0 -pg 1 -lvl 6 -x 2300 -y 740 -defaultsOSRD
+preplace portBus reg8_o_0 -pg 1 -lvl 6 -x 2300 -y 660 -defaultsOSRD
+preplace portBus reg9_o_0 -pg 1 -lvl 6 -x 2300 -y 680 -defaultsOSRD
+preplace portBus reg10_o_0 -pg 1 -lvl 6 -x 2300 -y 700 -defaultsOSRD
+preplace portBus reg11_o_0 -pg 1 -lvl 6 -x 2300 -y 720 -defaultsOSRD
+preplace portBus reg0_o_0 -pg 1 -lvl 6 -x 2300 -y 500 -defaultsOSRD
+preplace portBus ro_in8_0 -pg 1 -lvl 0 -x -120 -y 590 -defaultsOSRD
+preplace portBus ro_in5_0 -pg 1 -lvl 0 -x -120 -y 480 -defaultsOSRD
+preplace portBus ro_in9_0 -pg 1 -lvl 0 -x -120 -y 610 -defaultsOSRD
+preplace portBus ro_in10_0 -pg 1 -lvl 0 -x -120 -y 630 -defaultsOSRD
+preplace portBus ro_in14_0 -pg 1 -lvl 0 -x -120 -y 710 -defaultsOSRD
+preplace portBus ro_in11_0 -pg 1 -lvl 0 -x -120 -y 650 -defaultsOSRD
+preplace portBus ro_in12_0 -pg 1 -lvl 0 -x -120 -y 670 -defaultsOSRD
+preplace portBus ro_in15_0 -pg 1 -lvl 0 -x -120 -y 730 -defaultsOSRD
+preplace portBus ro_in16_0 -pg 1 -lvl 0 -x -120 -y 750 -defaultsOSRD
+preplace portBus ro_in13_0 -pg 1 -lvl 0 -x -120 -y 690 -defaultsOSRD
+preplace portBus ro_in17_0 -pg 1 -lvl 0 -x -120 -y 770 -defaultsOSRD
+preplace portBus ro_in18_0 -pg 1 -lvl 0 -x -120 -y 790 -defaultsOSRD
+preplace portBus ro_in0_0 -pg 1 -lvl 0 -x -120 -y 340 -defaultsOSRD
+preplace portBus ro_in19_0 -pg 1 -lvl 0 -x -120 -y 810 -defaultsOSRD
+preplace portBus ro_in1_0 -pg 1 -lvl 0 -x -120 -y 360 -defaultsOSRD
+preplace portBus ro_in2_0 -pg 1 -lvl 0 -x -120 -y 380 -defaultsOSRD
+preplace portBus ro_in6_0 -pg 1 -lvl 0 -x -120 -y 440 -defaultsOSRD
+preplace portBus ro_in3_0 -pg 1 -lvl 0 -x -120 -y 420 -defaultsOSRD
+preplace portBus ro_in4_0 -pg 1 -lvl 0 -x -120 -y 460 -defaultsOSRD
+preplace portBus ro_in7_0 -pg 1 -lvl 0 -x -120 -y 500 -defaultsOSRD
+preplace portBus ro_we_i_0 -pg 1 -lvl 0 -x -120 -y 400 -defaultsOSRD
+preplace inst microblaze_0 -pg 1 -lvl 2 -x 570 -y 90 -defaultsOSRD
+preplace inst microblaze_0_local_memory -pg 1 -lvl 3 -x 1150 -y 130 -defaultsOSRD
+preplace inst mdm_1 -pg 1 -lvl 1 -x 120 -y 80 -defaultsOSRD
+preplace inst rst_Clk_100M -pg 1 -lvl 1 -x 120 -y 260 -defaultsOSRD
+preplace inst axi_uartlite_0 -pg 1 -lvl 4 -x 1650 -y 280 -defaultsOSRD
+preplace inst axi_iic_0 -pg 1 -lvl 4 -x 1650 -y 130 -defaultsOSRD
+preplace inst AXI4_Lite_Register_F_0 -pg 1 -lvl 4 -x 1650 -y 640 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 3 -x 1150 -y 550 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 5 -x 1990 -y 340 -defaultsOSRD
+preplace inst axi_interconnect_0 -pg 1 -lvl 3 -x 1150 -y -100 -defaultsOSRD
+preplace netloc AXI4_Lite_Register_F_0_cpu_wr_pulse_o 1 4 2 NJ 760 2210
+preplace netloc AXI4_Lite_Register_F_0_reg0_o 1 4 2 NJ 520 2090
+preplace netloc AXI4_Lite_Register_F_0_reg10_o 1 4 2 NJ 720 2190
+preplace netloc AXI4_Lite_Register_F_0_reg11_o 1 4 2 NJ 740 2200
+preplace netloc AXI4_Lite_Register_F_0_reg1_o 1 4 2 NJ 540 2100
+preplace netloc AXI4_Lite_Register_F_0_reg2_o 1 4 2 NJ 560 2110
+preplace netloc AXI4_Lite_Register_F_0_reg3_o 1 4 2 NJ 580 2120
+preplace netloc AXI4_Lite_Register_F_0_reg4_o 1 4 2 NJ 600 2130
+preplace netloc AXI4_Lite_Register_F_0_reg5_o 1 4 2 NJ 620 2140
+preplace netloc AXI4_Lite_Register_F_0_reg6_o 1 4 2 NJ 640 2150
+preplace netloc AXI4_Lite_Register_F_0_reg7_o 1 4 2 NJ 660 2160
+preplace netloc AXI4_Lite_Register_F_0_reg8_o 1 4 2 NJ 680 2170
+preplace netloc AXI4_Lite_Register_F_0_reg9_o 1 4 2 NJ 700 2180
+preplace netloc axi_iic_0_gpo 1 4 2 NJ 150 N
+preplace netloc ext_reset_in_0_1 1 0 3 NJ 530 NJ 530 NJ
+preplace netloc mdm_1_debug_sys_rst 1 0 2 -90 150 300
+preplace netloc microblaze_0_Clk 1 0 5 -100 160 320 180 910 240 1390 50 1810
+preplace netloc reset_1 1 0 1 NJ 240
+preplace netloc ro_in0_0_1 1 0 4 -90J 360 NJ 360 NJ 360 1450J
+preplace netloc ro_in10_0_1 1 0 4 NJ 630 NJ 630 860J 660 1440J
+preplace netloc ro_in11_0_1 1 0 4 NJ 650 NJ 650 840J 670 NJ
+preplace netloc ro_in12_0_1 1 0 4 NJ 670 NJ 670 830J 700 1480J
+preplace netloc ro_in13_0_1 1 0 4 NJ 690 NJ 690 820J 710 NJ
+preplace netloc ro_in14_0_1 1 0 4 NJ 710 NJ 710 810J 720 1380J
+preplace netloc ro_in15_0_1 1 0 4 NJ 730 NJ 730 NJ 730 1370J
+preplace netloc ro_in16_0_1 1 0 4 NJ 750 NJ 750 NJ 750 1360J
+preplace netloc ro_in17_0_1 1 0 4 NJ 770 NJ 770 NJ 770 1350J
+preplace netloc ro_in18_0_1 1 0 4 NJ 790 NJ 790 NJ 790 1340J
+preplace netloc ro_in19_0_1 1 0 4 NJ 810 NJ 810 NJ 810 1330J
+preplace netloc ro_in1_0_1 1 0 4 -100J 370 NJ 370 NJ 370 1440J
+preplace netloc ro_in2_0_1 1 0 4 NJ 380 NJ 380 NJ 380 1420J
+preplace netloc ro_in3_0_1 1 0 4 NJ 420 NJ 420 NJ 420 1410J
+preplace netloc ro_in4_0_1 1 0 4 NJ 460 NJ 460 890J 440 1360J
+preplace netloc ro_in5_0_1 1 0 4 -90J 430 NJ 430 NJ 430 1370J
+preplace netloc ro_in6_0_1 1 0 4 NJ 440 NJ 440 880J 650 1360J
+preplace netloc ro_in7_0_1 1 0 4 NJ 500 NJ 500 900J 450 1350J
+preplace netloc ro_in8_0_1 1 0 4 NJ 590 NJ 590 870J 680 1370J
+preplace netloc ro_in9_0_1 1 0 4 NJ 610 NJ 610 850J 690 1460J
+preplace netloc ro_we_i_0_1 1 0 4 NJ 400 NJ 400 NJ 400 1430J
+preplace netloc rst_Clk_100M_bus_struct_reset 1 1 2 NJ 240 840
+preplace netloc rst_Clk_100M_mb_reset 1 1 1 310 120n
+preplace netloc rst_Clk_100M_peripheral_aresetn 1 1 3 310 230 880 230 1400
+preplace netloc axi_iic_0_IIC 1 4 2 NJ 110 N
+preplace netloc axi_interconnect_0_M00_AXI 1 3 1 1480 -120n
+preplace netloc axi_interconnect_0_M01_AXI 1 3 1 1470 -100n
+preplace netloc axi_interconnect_0_M02_AXI 1 3 1 1460 -80n
+preplace netloc axi_uartlite_0_UART 1 4 2 1820J 270 2090
+preplace netloc microblaze_0_M_AXI_DP 1 2 1 840 -200n
+preplace netloc microblaze_0_debug 1 1 1 300 70n
+preplace netloc microblaze_0_dlmb_1 1 2 1 900 70n
+preplace netloc microblaze_0_ilmb_1 1 2 1 890 90n
+levelinfo -pg 1 -120 120 570 1150 1650 1990 2300
+pagesize -pg 1 -db -bbox -sgen -290 -260 2530 1110
+"
+}
+{
+   "da_axi4_cnt":"2",
+   "da_board_cnt":"3",
+   "da_clkrst_cnt":"2",
+   "da_mb_cnt":"1"
+}

@@ -1,0 +1,5 @@
+
+set_property top rx_gtwizard_vc709_sfp_optical_quadpll_txonly_TB [get_filesets sim_1]
+set_property top rx_gtwizard_vc709_sfp_optical_quadpll_txonly_exdes [current_fileset]
+
+
